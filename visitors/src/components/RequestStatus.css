@@ -1,0 +1,88 @@
+.request-status-container {
+  max-width: 1000px;
+  margin: 8px auto;
+  background: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.rs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.rs-controls select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin-right: 8px;
+}
+
+.rs-refresh {
+  padding: 7px 12px;
+  background: #2f855a;
+  color: #fff;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.rs-table-wrap {
+  overflow-x: auto;
+}
+
+.rs-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.rs-table th,
+.rs-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #e6e8eb;
+  text-align: left;
+}
+
+.rs-table th {
+  background: #f3f6fb;
+  color: #222;
+  font-weight: 600;
+}
+
+.rs-badge {
+  padding: 6px 10px;
+  border-radius: 18px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.rs-accepted {
+  background: #22c55e;
+  color: #fff;
+}
+.rs-rejected {
+  background: #ef4444;
+  color: #fff;
+}
+
+.rs-action {
+  margin-left: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: none;
+  background: #3182ce;
+  color: white;
+  cursor: pointer;
+}
+
+.rs-error {
+  color: #ef4444;
+}
+.small {
+  font-size: 11px;
+  color: #666;
+  margin-top: 4px;
+}
