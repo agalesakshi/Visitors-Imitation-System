@@ -1,0 +1,65 @@
+.login-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f857a6, #ff5858); /* Change this gradient */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.login-box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 40px 30px;
+  border-radius: 20px;
+  width: 350px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  color: white;
+  text-align: center;
+}
+
+.login-box h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.login-box form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-box input {
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: white;
+  color: black;
+}
+
+.login-box button {
+  margin-top: 15px;
+  padding: 12px;
+  background: white;
+  color: #f857a6;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-box button:hover {
+  background: #ffe4ec;
+}
+
+.forgot, .signup {
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.message {
+  margin-top: 10px;
+  color: yellow;
+}
