@@ -1,0 +1,43 @@
+const express = require('express');
+const router = express.Router();
+const multer = require('multer');
+const {
+  createVisitorRequest,
+  getVisitorHistory,
+  rescheduleVisitorRequest
+} = require('../controllers/employeeController');
+
+const auth = require('../Middleware/authMiddleware');
+const role = require('../Middleware/rolemiddleware');
+const { getRequestStatus } = require('../controllers/employeeController');
+
+// For file uploads
+const storage = multer.diskStorage({
+  destination: 'uploads/',
+  filename: (req, file, cb) => cb(null, Date.now() + '-' + file.originalname)
+});
+const upload = multer({ storage });
+
+// Routes
+router.post(
+  '/visitor-request',
+  auth,
+  role('employee'),
+  upload.single('idProof'),
+  createVisitorRequest
+);
+
+router.get(
+  '/visitor-history',
+  auth,
+  role('employee'),
+  getVisitorHistory
+);
+
+router.put('/reschedule', auth, role('employee'), rescheduleVisitorRequest);
+router.get('/request-status', auth, role('employee'), getRequestStatus);
+
+
+
+
+module.exports = router;
